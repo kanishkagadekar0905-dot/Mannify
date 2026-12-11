@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Mannify — Learn • Play • Dream",
+  "short_name": "Mannify",
+  "description": "Mannify (Learn • Play • Dream) is a child-friendly interactive playground teaching manners, kindness, values, word puzzles, and animated stories.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4FAFF",
+  "theme_color": "#F4FAFF",
+  "icons": [
+    {
+      "src": "/assets/aistudio/Mannify_logo_cfdaadf7.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}

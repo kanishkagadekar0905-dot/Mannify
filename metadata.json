@@ -1,0 +1,6 @@
+{
+  "name": "Manners Magic",
+  "description": "Interactive educational playground teaching children aged 4-7 good manners, kindness, hygiene, and positive social habits through lessons, mini-games, animated stories, and rewards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
